@@ -1,0 +1,23 @@
+# Go 编译产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+*.mod
+*.sum.bak
+vendor/  # 依赖目录(go mod 会自动下载，无需上传)
+go-build/
+__debug_bin
+
+# IDE 配置文件（根据你用的工具选择，比如 VS Code、Goland）
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store  # macOS 系统文件
+
+# RabbitMQ 相关（如果本地有日志、数据文件，无需上传）
+rabbitmq-logs/
+rabbitmq-data/
